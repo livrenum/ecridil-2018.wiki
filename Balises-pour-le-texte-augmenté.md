@@ -24,5 +24,10 @@ Pour la page, il n’y a qu’à ajouter le numéro comme paramètre supplémnta
 
 ```
 {{< hl-cite "Souchier2019" 95 >}}
+```
 
+Ne pas oublier d’ajouter les parenthèses, lorsque c’est souhaité : 
+
+```
+({{< hl-cite "Souchier2019" >}})
 ```
